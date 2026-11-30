@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-11-30T09:30:45+00:00",
-    "count": 88,
+    "generatedAt": "2026-11-30T10:27:38+00:00",
+    "count": 87,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -986,39 +986,6 @@
                     "repository": "helsingborg-stad/component-library"
                 }
             ]
-        },
-        {
-            "id": "PR_kwDORWsnoc8AAAABS3lKng",
-            "title": "Add search page layout slot filters and frontend search lifecycle events",
-            "url": "https://github.com/Considbrs-Webdev/typesense-search/pull/20",
-            "repository": "Considbrs-Webdev/typesense-search",
-            "createdAt": "2026-11-30T07:49:41Z",
-            "number": 20,
-            "state": "OPEN",
-            "author": {
-                "login": "WilliamLundqvist",
-                "avatarUrl": "https://avatars.githubusercontent.com/u/157830304?u=1518f2787ea42dee9e4e4579a9b7a38ab91887f6&v=4",
-                "url": "https://github.com/WilliamLundqvist",
-                "company": "Consid Bor\u00e5s AB"
-            },
-            "assignees": [],
-            "labels": [],
-            "milestone": null,
-            "type": null,
-            "subIssues": {
-                "total": 0,
-                "completed": 0,
-                "percentCompleted": 0
-            },
-            "subIssueUrls": [],
-            "relationshipSummary": {
-                "blockedBy": 0,
-                "totalBlockedBy": 0,
-                "blocking": 0,
-                "totalBlocking": 0,
-                "linked": 0
-            },
-            "relationships": []
         },
         {
             "id": "PR_kwDOGyB3t88AAAABS3TXWA",
