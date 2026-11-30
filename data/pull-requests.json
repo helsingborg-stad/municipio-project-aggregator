@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-11-30T07:30:27+00:00",
-    "count": 85,
+    "generatedAt": "2026-11-30T08:31:51+00:00",
+    "count": 89,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -157,20 +157,6 @@
         },
         {
             "owner": "helsingborg-stad",
-            "name": "lix-calculator",
-            "fullName": "helsingborg-stad/lix-calculator",
-            "description": "R\u00e4knar ut lix-v\u00e4rde p\u00e5 texter i huvudytan f\u00f6r ett inl\u00e4gg. ",
-            "url": "https://github.com/helsingborg-stad/lix-calculator"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "api-schools-manager",
-            "fullName": "helsingborg-stad/api-schools-manager",
-            "description": "",
-            "url": "https://github.com/helsingborg-stad/api-schools-manager"
-        },
-        {
-            "owner": "helsingborg-stad",
             "name": "modularity-timeline",
             "fullName": "helsingborg-stad/modularity-timeline",
             "description": "A module to display a timeline",
@@ -182,6 +168,20 @@
             "fullName": "helsingborg-stad/wpmu-security",
             "description": "Adds basic security features to WordPress",
             "url": "https://github.com/helsingborg-stad/wpmu-security"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "lix-calculator",
+            "fullName": "helsingborg-stad/lix-calculator",
+            "description": "R\u00e4knar ut lix-v\u00e4rde p\u00e5 texter i huvudytan f\u00f6r ett inl\u00e4gg. ",
+            "url": "https://github.com/helsingborg-stad/lix-calculator"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "api-schools-manager",
+            "fullName": "helsingborg-stad/api-schools-manager",
+            "description": "",
+            "url": "https://github.com/helsingborg-stad/api-schools-manager"
         },
         {
             "owner": "helsingborg-stad",
@@ -914,6 +914,145 @@
         }
     ],
     "items": [
+        {
+            "id": "PR_kwDOAuIygs8AAAABS3ww7A",
+            "title": "fix: invalid nonce eneo",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2443",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-11-30T08:04:33Z",
+            "number": 2443,
+            "state": "OPEN",
+            "author": {
+                "login": "NiclasNorin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/103985736?u=c40078a426bd0972d8af8c1d417731ede99dcd95&v=4",
+                "url": "https://github.com/NiclasNorin",
+                "company": ""
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "PR_kwDOAuIygs8AAAABS3oJhQ",
+            "title": "fix: pass null instead of false to person component",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2442",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-11-30T07:53:15Z",
+            "number": 2442,
+            "state": "OPEN",
+            "author": {
+                "login": "camitzdennis",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/153924153?u=56c8f99798fa05d5cd4d86e282b5e7a91f4f5626&v=4",
+                "url": "https://github.com/camitzdennis",
+                "company": "@helsingborg-stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 1
+            },
+            "relationships": [
+                {
+                    "event": "cross-referenced",
+                    "title": "fix: correct nested component calls and keep types narrow",
+                    "url": "https://github.com/helsingborg-stad/component-library/pull/777",
+                    "repository": "helsingborg-stad/component-library"
+                }
+            ]
+        },
+        {
+            "id": "PR_kwDORWsnoc8AAAABS3lKng",
+            "title": "Add search page layout slot filters and frontend search lifecycle events",
+            "url": "https://github.com/Considbrs-Webdev/typesense-search/pull/20",
+            "repository": "Considbrs-Webdev/typesense-search",
+            "createdAt": "2026-11-30T07:49:41Z",
+            "number": 20,
+            "state": "OPEN",
+            "author": {
+                "login": "WilliamLundqvist",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/157830304?u=1518f2787ea42dee9e4e4579a9b7a38ab91887f6&v=4",
+                "url": "https://github.com/WilliamLundqvist",
+                "company": "Consid Bor\u00e5s AB"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "PR_kwDOAuIygs8AAAABS3aX3Q",
+            "title": "fix: tab menu positioning",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2441",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-11-30T07:35:00Z",
+            "number": 2441,
+            "state": "OPEN",
+            "author": {
+                "login": "NiclasNorin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/103985736?u=c40078a426bd0972d8af8c1d417731ede99dcd95&v=4",
+                "url": "https://github.com/NiclasNorin",
+                "company": ""
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
         {
             "id": "PR_kwDOGyB3t88AAAABS3TXWA",
             "title": "6.5.1",
@@ -3260,7 +3399,7 @@
                 "totalBlockedBy": 0,
                 "blocking": 0,
                 "totalBlocking": 0,
-                "linked": 5
+                "linked": 6
             },
             "relationships": [
                 {
@@ -3292,6 +3431,12 @@
                     "title": "fix: pass null instead of false for empty button href and icon",
                     "url": "https://github.com/helsingborg-stad/modularity-recommend/pull/27",
                     "repository": "helsingborg-stad/modularity-recommend"
+                },
+                {
+                    "event": "cross-referenced",
+                    "title": "fix: pass null instead of false to person component",
+                    "url": "https://github.com/helsingborg-stad/Municipio/pull/2442",
+                    "repository": "helsingborg-stad/Municipio"
                 }
             ]
         },
