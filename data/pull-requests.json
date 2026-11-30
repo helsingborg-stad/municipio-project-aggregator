@@ -5,7 +5,7 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-11-30T11:26:29+00:00",
+    "generatedAt": "2026-11-30T12:31:34+00:00",
     "count": 88,
     "repositories": [
         {
@@ -262,17 +262,17 @@
         },
         {
             "owner": "Considbrs-Webdev",
-            "name": "modularity-folder-browser",
-            "fullName": "Considbrs-Webdev/modularity-folder-browser",
-            "description": "",
-            "url": "https://github.com/Considbrs-Webdev/modularity-folder-browser"
-        },
-        {
-            "owner": "Considbrs-Webdev",
             "name": "modularity-link-cards",
             "fullName": "Considbrs-Webdev/modularity-link-cards",
             "description": "A grid of clickable link cards with icons.",
             "url": "https://github.com/Considbrs-Webdev/modularity-link-cards"
+        },
+        {
+            "owner": "Considbrs-Webdev",
+            "name": "modularity-folder-browser",
+            "fullName": "Considbrs-Webdev/modularity-folder-browser",
+            "description": "",
+            "url": "https://github.com/Considbrs-Webdev/modularity-folder-browser"
         },
         {
             "owner": "helsingborg-stad",
@@ -921,12 +921,12 @@
     ],
     "items": [
         {
-            "id": "PR_kwDOAuIygs8AAAABS6W0wQ",
-            "title": "fix: chat faulty key with non a to z letters",
-            "url": "https://github.com/helsingborg-stad/Municipio/pull/2447",
+            "id": "PR_kwDOAuIygs8AAAABS7J8xQ",
+            "title": "feat: new chat button puzzel",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2448",
             "repository": "helsingborg-stad/Municipio",
-            "createdAt": "2026-11-30T11:13:11Z",
-            "number": 2447,
+            "createdAt": "2026-11-30T12:07:55Z",
+            "number": 2448,
             "state": "OPEN",
             "author": {
                 "login": "NiclasNorin",
