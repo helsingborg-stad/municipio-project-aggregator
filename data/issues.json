@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-11-30T11:13:32+00:00",
-    "count": 123,
+    "generatedAt": "2026-11-30T12:19:22+00:00",
+    "count": 129,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -715,6 +715,12 @@
             "company": ""
         },
         {
+            "login": "cursoragent",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/199161495?v=4",
+            "url": "https://github.com/cursoragent",
+            "company": ""
+        },
+        {
             "login": "dannil76",
             "avatarUrl": "https://avatars.githubusercontent.com/u/768077?v=4",
             "url": "https://github.com/dannil76",
@@ -920,6 +926,211 @@
         }
     ],
     "items": [
+        {
+            "id": "I_kwDOOwvk6M8AAAABjxkFaQ",
+            "title": "Plan and implement a staged strict Content Security Policy",
+            "url": "https://github.com/helsingborg-stad/wpmu-security/issues/37",
+            "repository": "helsingborg-stad/wpmu-security",
+            "createdAt": "2026-11-30T11:59:14Z",
+            "number": 37,
+            "state": "OPEN",
+            "author": {
+                "login": "sebastianthulin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/797129?u=5954273c02b122b8f41cb488b854ca85269fc581&v=4",
+                "url": "https://github.com/sebastianthulin",
+                "company": "Helsingborgs stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "I_kwDOOwvk6M8AAAABjxj28A",
+            "title": "Investigate missing Referrer-Policy and ensure consistent delivery",
+            "url": "https://github.com/helsingborg-stad/wpmu-security/issues/36",
+            "repository": "helsingborg-stad/wpmu-security",
+            "createdAt": "2026-11-30T11:59:01Z",
+            "number": 36,
+            "state": "OPEN",
+            "author": {
+                "login": "sebastianthulin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/797129?u=5954273c02b122b8f41cb488b854ca85269fc581&v=4",
+                "url": "https://github.com/sebastianthulin",
+                "company": "Helsingborgs stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "I_kwDOOwvk6M8AAAABjxd2_Q",
+            "title": "Implement configurable Trusted Types reporting and enforcement",
+            "url": "https://github.com/helsingborg-stad/wpmu-security/issues/35",
+            "repository": "helsingborg-stad/wpmu-security",
+            "createdAt": "2026-11-30T11:53:41Z",
+            "number": 35,
+            "state": "OPEN",
+            "author": {
+                "login": "sebastianthulin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/797129?u=5954273c02b122b8f41cb488b854ca85269fc581&v=4",
+                "url": "https://github.com/sebastianthulin",
+                "company": "Helsingborgs stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 1
+            },
+            "relationships": [
+                {
+                    "event": "cross-referenced",
+                    "title": "Plan and implement a staged strict Content Security Policy",
+                    "url": "https://github.com/helsingborg-stad/wpmu-security/issues/37",
+                    "repository": "helsingborg-stad/wpmu-security"
+                }
+            ]
+        },
+        {
+            "id": "I_kwDOOwvk6M8AAAABjxdi3g",
+            "title": "Add configurable clickjacking protection using CSP frame-ancestors",
+            "url": "https://github.com/helsingborg-stad/wpmu-security/issues/34",
+            "repository": "helsingborg-stad/wpmu-security",
+            "createdAt": "2026-11-30T11:53:24Z",
+            "number": 34,
+            "state": "OPEN",
+            "author": {
+                "login": "sebastianthulin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/797129?u=5954273c02b122b8f41cb488b854ca85269fc581&v=4",
+                "url": "https://github.com/sebastianthulin",
+                "company": "Helsingborgs stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "I_kwDOOwvk6M8AAAABjxdU0Q",
+            "title": "Implement configurable Cross-Origin-Opener-Policy (COOP)",
+            "url": "https://github.com/helsingborg-stad/wpmu-security/issues/33",
+            "repository": "helsingborg-stad/wpmu-security",
+            "createdAt": "2026-11-30T11:53:12Z",
+            "number": 33,
+            "state": "OPEN",
+            "author": {
+                "login": "sebastianthulin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/797129?u=5954273c02b122b8f41cb488b854ca85269fc581&v=4",
+                "url": "https://github.com/sebastianthulin",
+                "company": "Helsingborgs stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "I_kwDOOwvk6M8AAAABjxdGWQ",
+            "title": "Fix HSTS HTTPS detection and improve configuration",
+            "url": "https://github.com/helsingborg-stad/wpmu-security/issues/32",
+            "repository": "helsingborg-stad/wpmu-security",
+            "createdAt": "2026-11-30T11:53:00Z",
+            "number": 32,
+            "state": "OPEN",
+            "author": {
+                "login": "sebastianthulin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/797129?u=5954273c02b122b8f41cb488b854ca85269fc581&v=4",
+                "url": "https://github.com/sebastianthulin",
+                "company": "Helsingborgs stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
         {
             "id": "I_kwDOCquRHc8AAAABeVeNsg",
             "title": "The object position does not have any effect on full width segments",
