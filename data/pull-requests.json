@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-11-30T15:25:29+00:00",
-    "count": 92,
+    "generatedAt": "2026-11-30T16:27:56+00:00",
+    "count": 95,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -921,6 +921,138 @@
     ],
     "items": [
         {
+            "id": "PR_kwDOOwvk6M8AAAABS-9ajQ",
+            "title": "Add staged CSP hardening controls",
+            "url": "https://github.com/helsingborg-stad/wpmu-security/pull/45",
+            "repository": "helsingborg-stad/wpmu-security",
+            "createdAt": "2026-11-30T16:05:51Z",
+            "number": 45,
+            "state": "OPEN",
+            "author": {
+                "login": "sebastianthulin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/797129?u=5954273c02b122b8f41cb488b854ca85269fc581&v=4",
+                "url": "https://github.com/sebastianthulin",
+                "company": "Helsingborgs stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "PR_kwDOOwvk6M8AAAABS-5G8g",
+            "title": "Add staged Trusted Types policy controls",
+            "url": "https://github.com/helsingborg-stad/wpmu-security/pull/44",
+            "repository": "helsingborg-stad/wpmu-security",
+            "createdAt": "2026-11-30T16:01:46Z",
+            "number": 44,
+            "state": "OPEN",
+            "author": {
+                "login": "sebastianthulin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/797129?u=5954273c02b122b8f41cb488b854ca85269fc581&v=4",
+                "url": "https://github.com/sebastianthulin",
+                "company": "Helsingborgs stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "PR_kwDOOwvk6M8AAAABS-ywsA",
+            "title": "Exclude surrounding punctuation from CSP URL matches",
+            "url": "https://github.com/helsingborg-stad/wpmu-security/pull/43",
+            "repository": "helsingborg-stad/wpmu-security",
+            "createdAt": "2026-11-30T15:55:52Z",
+            "number": 43,
+            "state": "OPEN",
+            "author": {
+                "login": "sebastianthulin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/797129?u=5954273c02b122b8f41cb488b854ca85269fc581&v=4",
+                "url": "https://github.com/sebastianthulin",
+                "company": "Helsingborgs stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "PR_kwDOOwvk6M8AAAABS-veQg",
+            "title": "Add REST API rate limit settings",
+            "url": "https://github.com/helsingborg-stad/wpmu-security/pull/42",
+            "repository": "helsingborg-stad/wpmu-security",
+            "createdAt": "2026-11-30T15:52:57Z",
+            "number": 42,
+            "state": "OPEN",
+            "author": {
+                "login": "sebastianthulin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/797129?u=5954273c02b122b8f41cb488b854ca85269fc581&v=4",
+                "url": "https://github.com/sebastianthulin",
+                "company": "Helsingborgs stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
             "id": "PR_kwDOOwvk6M8AAAABS95ckg",
             "title": "Add configurable CSP frame ancestors",
             "url": "https://github.com/helsingborg-stad/wpmu-security/pull/41",
@@ -999,39 +1131,6 @@
                 "avatarUrl": "https://avatars.githubusercontent.com/u/797129?u=5954273c02b122b8f41cb488b854ca85269fc581&v=4",
                 "url": "https://github.com/sebastianthulin",
                 "company": "Helsingborgs stad"
-            },
-            "assignees": [],
-            "labels": [],
-            "milestone": null,
-            "type": null,
-            "subIssues": {
-                "total": 0,
-                "completed": 0,
-                "percentCompleted": 0
-            },
-            "subIssueUrls": [],
-            "relationshipSummary": {
-                "blockedBy": 0,
-                "totalBlockedBy": 0,
-                "blocking": 0,
-                "totalBlocking": 0,
-                "linked": 0
-            },
-            "relationships": []
-        },
-        {
-            "id": "PR_kwDOAuIygs8AAAABS90OFA",
-            "title": "feat: working new session puzzel chat",
-            "url": "https://github.com/helsingborg-stad/Municipio/pull/2450",
-            "repository": "helsingborg-stad/Municipio",
-            "createdAt": "2026-11-30T14:58:39Z",
-            "number": 2450,
-            "state": "OPEN",
-            "author": {
-                "login": "NiclasNorin",
-                "avatarUrl": "https://avatars.githubusercontent.com/u/103985736?u=c40078a426bd0972d8af8c1d417731ede99dcd95&v=4",
-                "url": "https://github.com/NiclasNorin",
-                "company": ""
             },
             "assignees": [],
             "labels": [],
