@@ -5,7 +5,7 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-11-30T14:15:24+00:00",
+    "generatedAt": "2026-11-30T15:13:38+00:00",
     "count": 129,
     "repositories": [
         {
@@ -988,9 +988,16 @@
                 "totalBlockedBy": 0,
                 "blocking": 0,
                 "totalBlocking": 0,
-                "linked": 0
+                "linked": 1
             },
-            "relationships": []
+            "relationships": [
+                {
+                    "event": "cross-referenced",
+                    "title": "Allow configuring the referrer policy",
+                    "url": "https://github.com/helsingborg-stad/wpmu-security/pull/40",
+                    "repository": "helsingborg-stad/wpmu-security"
+                }
+            ]
         },
         {
             "id": "I_kwDOOwvk6M8AAAABjxd2_Q",
@@ -1061,9 +1068,16 @@
                 "totalBlockedBy": 0,
                 "blocking": 0,
                 "totalBlocking": 0,
-                "linked": 0
+                "linked": 1
             },
-            "relationships": []
+            "relationships": [
+                {
+                    "event": "cross-referenced",
+                    "title": "Add configurable CSP frame ancestors",
+                    "url": "https://github.com/helsingborg-stad/wpmu-security/pull/41",
+                    "repository": "helsingborg-stad/wpmu-security"
+                }
+            ]
         },
         {
             "id": "I_kwDOOwvk6M8AAAABjxdU0Q",
@@ -1094,9 +1108,16 @@
                 "totalBlockedBy": 0,
                 "blocking": 0,
                 "totalBlocking": 0,
-                "linked": 0
+                "linked": 1
             },
-            "relationships": []
+            "relationships": [
+                {
+                    "event": "cross-referenced",
+                    "title": "Add configurable Cross-Origin-Opener-Policy",
+                    "url": "https://github.com/helsingborg-stad/wpmu-security/pull/39",
+                    "repository": "helsingborg-stad/wpmu-security"
+                }
+            ]
         },
         {
             "id": "I_kwDOOwvk6M8AAAABjxdGWQ",
@@ -1127,9 +1148,16 @@
                 "totalBlockedBy": 0,
                 "blocking": 0,
                 "totalBlocking": 0,
-                "linked": 0
+                "linked": 1
             },
-            "relationships": []
+            "relationships": [
+                {
+                    "event": "cross-referenced",
+                    "title": "Fix HSTS detection for current HTTPS request",
+                    "url": "https://github.com/helsingborg-stad/wpmu-security/pull/38",
+                    "repository": "helsingborg-stad/wpmu-security"
+                }
+            ]
         },
         {
             "id": "I_kwDOCquRHc8AAAABeVeNsg",
