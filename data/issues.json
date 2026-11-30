@@ -5,7 +5,7 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-11-30T15:13:38+00:00",
+    "generatedAt": "2026-11-30T16:15:03+00:00",
     "count": 129,
     "repositories": [
         {
@@ -37,18 +37,18 @@
             "url": "https://github.com/helsingborg-stad/wp-page-for-posttype"
         },
         {
-            "owner": "municipio-se",
-            "name": "municipio-deployment",
-            "fullName": "municipio-se/municipio-deployment",
-            "description": "Deploy Municipio",
-            "url": "https://github.com/municipio-se/municipio-deployment"
-        },
-        {
             "owner": "helsingborg-stad",
             "name": "api-event-manager",
             "fullName": "helsingborg-stad/api-event-manager",
             "description": "",
             "url": "https://github.com/helsingborg-stad/api-event-manager"
+        },
+        {
+            "owner": "municipio-se",
+            "name": "municipio-deployment",
+            "fullName": "municipio-se/municipio-deployment",
+            "description": "Deploy Municipio",
+            "url": "https://github.com/municipio-se/municipio-deployment"
         },
         {
             "owner": "helsingborg-stad",
@@ -955,9 +955,16 @@
                 "totalBlockedBy": 0,
                 "blocking": 0,
                 "totalBlocking": 0,
-                "linked": 0
+                "linked": 1
             },
-            "relationships": []
+            "relationships": [
+                {
+                    "event": "cross-referenced",
+                    "title": "Add staged CSP hardening controls",
+                    "url": "https://github.com/helsingborg-stad/wpmu-security/pull/45",
+                    "repository": "helsingborg-stad/wpmu-security"
+                }
+            ]
         },
         {
             "id": "I_kwDOOwvk6M8AAAABjxj28A",
@@ -1028,13 +1035,19 @@
                 "totalBlockedBy": 0,
                 "blocking": 0,
                 "totalBlocking": 0,
-                "linked": 1
+                "linked": 2
             },
             "relationships": [
                 {
                     "event": "cross-referenced",
                     "title": "Plan and implement a staged strict Content Security Policy",
                     "url": "https://github.com/helsingborg-stad/wpmu-security/issues/37",
+                    "repository": "helsingborg-stad/wpmu-security"
+                },
+                {
+                    "event": "cross-referenced",
+                    "title": "Add staged Trusted Types policy controls",
+                    "url": "https://github.com/helsingborg-stad/wpmu-security/pull/44",
                     "repository": "helsingborg-stad/wpmu-security"
                 }
             ]
