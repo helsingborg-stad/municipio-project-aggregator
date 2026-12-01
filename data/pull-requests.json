@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-01T12:41:12+00:00",
-    "count": 89,
+    "generatedAt": "2026-12-01T13:32:41+00:00",
+    "count": 88,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -1064,39 +1064,6 @@
                     "repository": "helsingborg-stad/component-library"
                 }
             ]
-        },
-        {
-            "id": "PR_kwDOGyB3t88AAAABS3TXWA",
-            "title": "6.5.1",
-            "url": "https://github.com/municipio-se/municipio-deployment/pull/249",
-            "repository": "municipio-se/municipio-deployment",
-            "createdAt": "2026-11-30T07:25:25Z",
-            "number": 249,
-            "state": "OPEN",
-            "author": {
-                "login": "thorbrink",
-                "avatarUrl": "https://avatars.githubusercontent.com/u/1064724?u=c160d0bbd448da06436bb83b1b60b1f37efbb887&v=4",
-                "url": "https://github.com/thorbrink",
-                "company": "@helsingborg-stad"
-            },
-            "assignees": [],
-            "labels": [],
-            "milestone": null,
-            "type": null,
-            "subIssues": {
-                "total": 0,
-                "completed": 0,
-                "percentCompleted": 0
-            },
-            "subIssueUrls": [],
-            "relationshipSummary": {
-                "blockedBy": 0,
-                "totalBlockedBy": 0,
-                "blocking": 0,
-                "totalBlocking": 0,
-                "linked": 0
-            },
-            "relationships": []
         },
         {
             "id": "PR_kwDORWsnoc8AAAABR3xxrw",
