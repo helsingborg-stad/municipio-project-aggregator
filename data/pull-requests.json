@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-01T11:30:37+00:00",
-    "count": 92,
+    "generatedAt": "2026-12-01T12:41:12+00:00",
+    "count": 89,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -993,86 +993,6 @@
             "relationships": []
         },
         {
-            "id": "PR_kwDOAuIygs8AAAABTM_CZg",
-            "title": "feat: sponsor offers \u2013 show activities and contact method, add activity taxonomy",
-            "url": "https://github.com/helsingborg-stad/Municipio/pull/2454",
-            "repository": "helsingborg-stad/Municipio",
-            "createdAt": "2026-12-01T10:18:58Z",
-            "number": 2454,
-            "state": "OPEN",
-            "author": {
-                "login": "camitzdennis",
-                "avatarUrl": "https://avatars.githubusercontent.com/u/153924153?u=56c8f99798fa05d5cd4d86e282b5e7a91f4f5626&v=4",
-                "url": "https://github.com/camitzdennis",
-                "company": "@helsingborg-stad"
-            },
-            "assignees": [],
-            "labels": [],
-            "milestone": null,
-            "type": null,
-            "subIssues": {
-                "total": 0,
-                "completed": 0,
-                "percentCompleted": 0
-            },
-            "subIssueUrls": [],
-            "relationshipSummary": {
-                "blockedBy": 0,
-                "totalBlockedBy": 0,
-                "blocking": 0,
-                "totalBlocking": 0,
-                "linked": 1
-            },
-            "relationships": [
-                {
-                    "event": "cross-referenced",
-                    "title": "feat(Sponsor): map location, activities and preferred contact method",
-                    "url": "https://github.com/helsingborg-stad/schema.org-transformer/pull/58",
-                    "repository": "helsingborg-stad/schema.org-transformer"
-                }
-            ]
-        },
-        {
-            "id": "PR_kwDOLwUbvs8AAAABTM-LYA",
-            "title": "feat(Sponsor): map location, activities and preferred contact method",
-            "url": "https://github.com/helsingborg-stad/schema.org-transformer/pull/58",
-            "repository": "helsingborg-stad/schema.org-transformer",
-            "createdAt": "2026-12-01T10:18:05Z",
-            "number": 58,
-            "state": "OPEN",
-            "author": {
-                "login": "camitzdennis",
-                "avatarUrl": "https://avatars.githubusercontent.com/u/153924153?u=56c8f99798fa05d5cd4d86e282b5e7a91f4f5626&v=4",
-                "url": "https://github.com/camitzdennis",
-                "company": "@helsingborg-stad"
-            },
-            "assignees": [],
-            "labels": [],
-            "milestone": null,
-            "type": null,
-            "subIssues": {
-                "total": 0,
-                "completed": 0,
-                "percentCompleted": 0
-            },
-            "subIssueUrls": [],
-            "relationshipSummary": {
-                "blockedBy": 0,
-                "totalBlockedBy": 0,
-                "blocking": 0,
-                "totalBlocking": 0,
-                "linked": 1
-            },
-            "relationships": [
-                {
-                    "event": "cross-referenced",
-                    "title": "feat: sponsor offers \u2013 show activities and contact method, add activity taxonomy",
-                    "url": "https://github.com/helsingborg-stad/Municipio/pull/2454",
-                    "repository": "helsingborg-stad/Municipio"
-                }
-            ]
-        },
-        {
             "id": "PR_kwDOOwvk6M8AAAABTM8QQw",
             "title": "Add opt-in nonce-based strict CSP",
             "url": "https://github.com/helsingborg-stad/wpmu-security/pull/47",
@@ -1085,39 +1005,6 @@
                 "avatarUrl": "https://avatars.githubusercontent.com/u/797129?u=5954273c02b122b8f41cb488b854ca85269fc581&v=4",
                 "url": "https://github.com/sebastianthulin",
                 "company": "Helsingborgs stad"
-            },
-            "assignees": [],
-            "labels": [],
-            "milestone": null,
-            "type": null,
-            "subIssues": {
-                "total": 0,
-                "completed": 0,
-                "percentCompleted": 0
-            },
-            "subIssueUrls": [],
-            "relationshipSummary": {
-                "blockedBy": 0,
-                "totalBlockedBy": 0,
-                "blocking": 0,
-                "totalBlocking": 0,
-                "linked": 0
-            },
-            "relationships": []
-        },
-        {
-            "id": "PR_kwDOAuIygs8AAAABS3ww7A",
-            "title": "fix: invalid nonce eneo",
-            "url": "https://github.com/helsingborg-stad/Municipio/pull/2443",
-            "repository": "helsingborg-stad/Municipio",
-            "createdAt": "2026-11-30T08:04:33Z",
-            "number": 2443,
-            "state": "OPEN",
-            "author": {
-                "login": "NiclasNorin",
-                "avatarUrl": "https://avatars.githubusercontent.com/u/103985736?u=c40078a426bd0972d8af8c1d417731ede99dcd95&v=4",
-                "url": "https://github.com/NiclasNorin",
-                "company": ""
             },
             "assignees": [],
             "labels": [],
