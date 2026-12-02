@@ -5,7 +5,7 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-02T07:37:07+00:00",
+    "generatedAt": "2026-12-02T08:36:29+00:00",
     "count": 89,
     "repositories": [
         {
@@ -255,17 +255,17 @@
         },
         {
             "owner": "Considbrs-Webdev",
-            "name": "modularity-folder-browser",
-            "fullName": "Considbrs-Webdev/modularity-folder-browser",
-            "description": "",
-            "url": "https://github.com/Considbrs-Webdev/modularity-folder-browser"
-        },
-        {
-            "owner": "Considbrs-Webdev",
             "name": "modularity-link-cards",
             "fullName": "Considbrs-Webdev/modularity-link-cards",
             "description": "A grid of clickable link cards with icons.",
             "url": "https://github.com/Considbrs-Webdev/modularity-link-cards"
+        },
+        {
+            "owner": "Considbrs-Webdev",
+            "name": "modularity-folder-browser",
+            "fullName": "Considbrs-Webdev/modularity-folder-browser",
+            "description": "",
+            "url": "https://github.com/Considbrs-Webdev/modularity-folder-browser"
         },
         {
             "owner": "helsingborg-stad",
@@ -927,18 +927,18 @@
     ],
     "items": [
         {
-            "id": "PR_kwDOAuIygs8AAAABTeWv7A",
-            "title": "feat: reliable way of starting the chat",
-            "url": "https://github.com/helsingborg-stad/Municipio/pull/2456",
-            "repository": "helsingborg-stad/Municipio",
-            "createdAt": "2026-12-02T07:26:38Z",
-            "number": 2456,
+            "id": "PR_kwDOGyB3t88AAAABTfQ9oQ",
+            "title": "feat: relay infront of redis ",
+            "url": "https://github.com/municipio-se/municipio-deployment/pull/252",
+            "repository": "municipio-se/municipio-deployment",
+            "createdAt": "2026-12-02T08:35:59Z",
+            "number": 252,
             "state": "OPEN",
             "author": {
-                "login": "NiclasNorin",
-                "avatarUrl": "https://avatars.githubusercontent.com/u/103985736?u=c40078a426bd0972d8af8c1d417731ede99dcd95&v=4",
-                "url": "https://github.com/NiclasNorin",
-                "company": ""
+                "login": "sebastianthulin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/797129?u=5954273c02b122b8f41cb488b854ca85269fc581&v=4",
+                "url": "https://github.com/sebastianthulin",
+                "company": "Helsingborgs stad"
             },
             "assignees": [],
             "labels": [],
