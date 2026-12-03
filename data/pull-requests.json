@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-03T16:34:15+00:00",
-    "count": 87,
+    "generatedAt": "2026-12-03T17:31:01+00:00",
+    "count": 89,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -926,6 +926,79 @@
         }
     ],
     "items": [
+        {
+            "id": "PR_kwDOAuIygs8AAAABT58Vjg",
+            "title": "feat: app mode (app bar, tab bar, favorites) for sites shown as an app",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2494",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-12-03T16:41:07Z",
+            "number": 2494,
+            "state": "OPEN",
+            "author": {
+                "login": "camitzdennis",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/153924153?u=56c8f99798fa05d5cd4d86e282b5e7a91f4f5626&v=4",
+                "url": "https://github.com/camitzdennis",
+                "company": "@helsingborg-stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "PR_kwDOAuIygs8AAAABT5768w",
+            "title": "fix(kulturkortet): do not repeat home path in auth urls on subdirectory sites",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2493",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-12-03T16:40:44Z",
+            "number": 2493,
+            "state": "OPEN",
+            "author": {
+                "login": "camitzdennis",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/153924153?u=56c8f99798fa05d5cd4d86e282b5e7a91f4f5626&v=4",
+                "url": "https://github.com/camitzdennis",
+                "company": "@helsingborg-stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 1
+            },
+            "relationships": [
+                {
+                    "event": "cross-referenced",
+                    "title": "feat: app mode (app bar, tab bar, favorites) for sites shown as an app",
+                    "url": "https://github.com/helsingborg-stad/Municipio/pull/2494",
+                    "repository": "helsingborg-stad/Municipio"
+                }
+            ]
+        },
         {
             "id": "PR_kwDOCquRHc8AAAABT4DXLQ",
             "title": "feat: hero refactor ",
