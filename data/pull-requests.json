@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-03T10:32:45+00:00",
-    "count": 85,
+    "generatedAt": "2026-12-03T11:31:09+00:00",
+    "count": 86,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -926,6 +926,39 @@
         }
     ],
     "items": [
+        {
+            "id": "PR_kwDOAuIygs8AAAABT064pA",
+            "title": "feat: archive filters",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2484",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-12-03T11:26:39Z",
+            "number": 2484,
+            "state": "OPEN",
+            "author": {
+                "login": "NiclasNorin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/103985736?u=c40078a426bd0972d8af8c1d417731ede99dcd95&v=4",
+                "url": "https://github.com/NiclasNorin",
+                "company": ""
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
         {
             "id": "PR_kwDOGyB3t88AAAABTRaP4w",
             "title": "6.5.2",
