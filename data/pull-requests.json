@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-03T11:31:09+00:00",
-    "count": 86,
+    "generatedAt": "2026-12-03T12:41:11+00:00",
+    "count": 89,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -926,6 +926,105 @@
         }
     ],
     "items": [
+        {
+            "id": "PR_kwDOAuIygs8AAAABT2AZ_Q",
+            "title": "refactor(search): create search results without legacy post props",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2488",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-12-03T12:39:38Z",
+            "number": 2488,
+            "state": "OPEN",
+            "author": {
+                "login": "thorbrink",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/1064724?u=c160d0bbd448da06436bb83b1b60b1f37efbb887&v=4",
+                "url": "https://github.com/thorbrink",
+                "company": "@helsingborg-stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "PR_kwDOAuIygs8AAAABT1_bCg",
+            "title": "refactor(modal): read modal content from the post object",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2487",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-12-03T12:38:34Z",
+            "number": 2487,
+            "state": "OPEN",
+            "author": {
+                "login": "thorbrink",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/1064724?u=c160d0bbd448da06436bb83b1b60b1f37efbb887&v=4",
+                "url": "https://github.com/thorbrink",
+                "company": "@helsingborg-stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "PR_kwDOAuIygs8AAAABT1qPDw",
+            "title": "fix: adding puzzel to csp",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2485",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-12-03T12:16:35Z",
+            "number": 2485,
+            "state": "OPEN",
+            "author": {
+                "login": "NiclasNorin",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/103985736?u=c40078a426bd0972d8af8c1d417731ede99dcd95&v=4",
+                "url": "https://github.com/NiclasNorin",
+                "company": ""
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
         {
             "id": "PR_kwDOAuIygs8AAAABT064pA",
             "title": "feat: archive filters",
