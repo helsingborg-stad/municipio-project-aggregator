@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-03T05:33:41+00:00",
-    "count": 88,
+    "generatedAt": "2026-12-03T06:48:03+00:00",
+    "count": 85,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -926,105 +926,6 @@
         }
     ],
     "items": [
-        {
-            "id": "PR_kwDOAuIygs8AAAABTkMBJg",
-            "title": "perf: fix frontpage hotspots found in Tideways trace",
-            "url": "https://github.com/helsingborg-stad/Municipio/pull/2465",
-            "repository": "helsingborg-stad/Municipio",
-            "createdAt": "2026-12-02T14:01:21Z",
-            "number": 2465,
-            "state": "OPEN",
-            "author": {
-                "login": "thorbrink",
-                "avatarUrl": "https://avatars.githubusercontent.com/u/1064724?u=c160d0bbd448da06436bb83b1b60b1f37efbb887&v=4",
-                "url": "https://github.com/thorbrink",
-                "company": "@helsingborg-stad"
-            },
-            "assignees": [],
-            "labels": [],
-            "milestone": null,
-            "type": null,
-            "subIssues": {
-                "total": 0,
-                "completed": 0,
-                "percentCompleted": 0
-            },
-            "subIssueUrls": [],
-            "relationshipSummary": {
-                "blockedBy": 0,
-                "totalBlockedBy": 0,
-                "blocking": 0,
-                "totalBlocking": 0,
-                "linked": 0
-            },
-            "relationships": []
-        },
-        {
-            "id": "PR_kwDOA6iOrc8AAAABTkKgqg",
-            "title": "perf: create component library lazily for modal",
-            "url": "https://github.com/helsingborg-stad/broken-link-detector/pull/37",
-            "repository": "helsingborg-stad/broken-link-detector",
-            "createdAt": "2026-12-02T13:59:55Z",
-            "number": 37,
-            "state": "OPEN",
-            "author": {
-                "login": "thorbrink",
-                "avatarUrl": "https://avatars.githubusercontent.com/u/1064724?u=c160d0bbd448da06436bb83b1b60b1f37efbb887&v=4",
-                "url": "https://github.com/thorbrink",
-                "company": "@helsingborg-stad"
-            },
-            "assignees": [],
-            "labels": [],
-            "milestone": null,
-            "type": null,
-            "subIssues": {
-                "total": 0,
-                "completed": 0,
-                "percentCompleted": 0
-            },
-            "subIssueUrls": [],
-            "relationshipSummary": {
-                "blockedBy": 0,
-                "totalBlockedBy": 0,
-                "blocking": 0,
-                "totalBlocking": 0,
-                "linked": 0
-            },
-            "relationships": []
-        },
-        {
-            "id": "PR_kwDOA2n8dM8AAAABTkIvgg",
-            "title": "perf: reuse blade engine within request",
-            "url": "https://github.com/helsingborg-stad/Customer-feedback/pull/43",
-            "repository": "helsingborg-stad/Customer-feedback",
-            "createdAt": "2026-12-02T13:58:21Z",
-            "number": 43,
-            "state": "OPEN",
-            "author": {
-                "login": "thorbrink",
-                "avatarUrl": "https://avatars.githubusercontent.com/u/1064724?u=c160d0bbd448da06436bb83b1b60b1f37efbb887&v=4",
-                "url": "https://github.com/thorbrink",
-                "company": "@helsingborg-stad"
-            },
-            "assignees": [],
-            "labels": [],
-            "milestone": null,
-            "type": null,
-            "subIssues": {
-                "total": 0,
-                "completed": 0,
-                "percentCompleted": 0
-            },
-            "subIssueUrls": [],
-            "relationshipSummary": {
-                "blockedBy": 0,
-                "totalBlockedBy": 0,
-                "blocking": 0,
-                "totalBlocking": 0,
-                "linked": 0
-            },
-            "relationships": []
-        },
         {
             "id": "PR_kwDOGyB3t88AAAABTRaP4w",
             "title": "6.5.2",
