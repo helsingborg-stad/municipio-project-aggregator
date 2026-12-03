@@ -5,7 +5,7 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-03T17:31:01+00:00",
+    "generatedAt": "2026-12-03T18:35:14+00:00",
     "count": 89,
     "repositories": [
         {
@@ -500,6 +500,13 @@
         },
         {
             "owner": "helsingborg-stad",
+            "name": "wpmu-fatal-error-when-equeue-too-early",
+            "fullName": "helsingborg-stad/wpmu-fatal-error-when-equeue-too-early",
+            "description": "Throws a descriptive exception when an enqueue or register of a asset is made before WordPress has initialized.",
+            "url": "https://github.com/helsingborg-stad/wpmu-fatal-error-when-equeue-too-early"
+        },
+        {
+            "owner": "helsingborg-stad",
             "name": "wpmu-invalidate-login-pagecache",
             "fullName": "helsingborg-stad/wpmu-invalidate-login-pagecache",
             "description": "Invalidates pagecache on submit of the login form.",
@@ -518,13 +525,6 @@
             "fullName": "Considbrs-Webdev/modularity-quick-links",
             "description": "A Modularity module that creates a responsive grid of link cards.",
             "url": "https://github.com/Considbrs-Webdev/modularity-quick-links"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "wpmu-fatal-error-when-equeue-too-early",
-            "fullName": "helsingborg-stad/wpmu-fatal-error-when-equeue-too-early",
-            "description": "Throws a descriptive exception when an enqueue or register of a asset is made before WordPress has initialized.",
-            "url": "https://github.com/helsingborg-stad/wpmu-fatal-error-when-equeue-too-early"
         },
         {
             "owner": "helsingborg-stad",
@@ -928,7 +928,7 @@
     "items": [
         {
             "id": "PR_kwDOAuIygs8AAAABT58Vjg",
-            "title": "feat: app mode (app bar, tab bar, favorites) for sites shown as an app",
+            "title": "feat: app mode with Settings \u2192 App (app bar, tabs, favorites) for sites shown in an app",
             "url": "https://github.com/helsingborg-stad/Municipio/pull/2494",
             "repository": "helsingborg-stad/Municipio",
             "createdAt": "2026-12-03T16:41:07Z",
@@ -993,7 +993,7 @@
             "relationships": [
                 {
                     "event": "cross-referenced",
-                    "title": "feat: app mode (app bar, tab bar, favorites) for sites shown as an app",
+                    "title": "feat: app mode with Settings \u2192 App (app bar, tabs, favorites) for sites shown in an app",
                     "url": "https://github.com/helsingborg-stad/Municipio/pull/2494",
                     "repository": "helsingborg-stad/Municipio"
                 }
