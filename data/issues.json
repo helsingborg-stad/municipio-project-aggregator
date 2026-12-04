@@ -5,7 +5,7 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-04T08:17:07+00:00",
+    "generatedAt": "2026-12-04T09:14:55+00:00",
     "count": 125,
     "repositories": [
         {
@@ -164,6 +164,13 @@
         },
         {
             "owner": "helsingborg-stad",
+            "name": "wpmu-security",
+            "fullName": "helsingborg-stad/wpmu-security",
+            "description": "Adds basic security features to WordPress",
+            "url": "https://github.com/helsingborg-stad/wpmu-security"
+        },
+        {
+            "owner": "helsingborg-stad",
             "name": "api-schools-manager",
             "fullName": "helsingborg-stad/api-schools-manager",
             "description": "",
@@ -175,13 +182,6 @@
             "fullName": "helsingborg-stad/lix-calculator",
             "description": "R\u00e4knar ut lix-v\u00e4rde p\u00e5 texter i huvudytan f\u00f6r ett inl\u00e4gg. ",
             "url": "https://github.com/helsingborg-stad/lix-calculator"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "wpmu-security",
-            "fullName": "helsingborg-stad/wpmu-security",
-            "description": "Adds basic security features to WordPress",
-            "url": "https://github.com/helsingborg-stad/wpmu-security"
         },
         {
             "owner": "helsingborg-stad",
@@ -521,13 +521,6 @@
         },
         {
             "owner": "helsingborg-stad",
-            "name": "wpmu-fatal-error-when-equeue-too-early",
-            "fullName": "helsingborg-stad/wpmu-fatal-error-when-equeue-too-early",
-            "description": "Throws a descriptive exception when an enqueue or register of a asset is made before WordPress has initialized.",
-            "url": "https://github.com/helsingborg-stad/wpmu-fatal-error-when-equeue-too-early"
-        },
-        {
-            "owner": "helsingborg-stad",
             "name": "modularity-frontend-form",
             "fullName": "helsingborg-stad/modularity-frontend-form",
             "description": "",
@@ -553,6 +546,13 @@
             "fullName": "helsingborg-stad/municipio-clone",
             "description": "WordPress plugin that enables WP-CLI command for cloning remote WordPress sites.",
             "url": "https://github.com/helsingborg-stad/municipio-clone"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "wpmu-fatal-error-when-equeue-too-early",
+            "fullName": "helsingborg-stad/wpmu-fatal-error-when-equeue-too-early",
+            "description": "Throws a descriptive exception when an enqueue or register of a asset is made before WordPress has initialized.",
+            "url": "https://github.com/helsingborg-stad/wpmu-fatal-error-when-equeue-too-early"
         },
         {
             "owner": "Considbrs-Webdev",
