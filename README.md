@@ -75,6 +75,7 @@ BUILD_TARGETS=sprints php backend/bin/build.php
 ```
 
 Sprint refreshes query GitHub Project v2 data and require a token with project read access, including the `read:project` scope.
+The scheduled GitHub Actions workflow uses a separate `GITHUB_PROJECT_TOKEN` repository secret for this access; configure it with permission to read the organization project. If unset, local builds fall back to `GITHUB_TOKEN`.
 
 You can also override the tracked project and repository settings:
 

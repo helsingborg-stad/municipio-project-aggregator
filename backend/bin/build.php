@@ -49,6 +49,25 @@ $config = new BuildConfig(
     itemLookbackDays: $itemLookbackDays,
 );
 
+$projectToken = getenv('GITHUB_PROJECT_TOKEN');
+if (
+    getenv('GITHUB_ACTIONS') === 'true'
+    && in_array(BuildTarget::Sprints, $buildTargets, true)
+    && ($projectToken === false || $projectToken === '')
+) {
+    fwrite(STDERR, "Error: GITHUB_PROJECT_TOKEN must be configured as a repository secret to refresh sprints in GitHub Actions.\n");
+    exit(1);
+}
+
+$projectConfig = new BuildConfig(
+    sourceScope: $config->sourceScope(),
+    topics: $config->topics(),
+    token: $projectToken === false || $projectToken === '' ? $token : $projectToken,
+    outputDirectory: $config->outputDirectory(),
+    generatedAt: $config->generatedAt(),
+    itemLookbackDays: $config->itemLookbackDays(),
+);
+
 $aggregator = new GitHubSourceAggregator(
     new GitHubRestClient(new StreamHttpClient()),
     new GitHubGraphQlClient(new StreamHttpClient()),
@@ -77,7 +96,7 @@ foreach ($buildTargets as $buildTarget) {
     }
 
     if ($buildTarget === BuildTarget::Sprints) {
-        writeSprintPayload($sprintAggregator, $config, $writer, $projectOwner, $projectNumber);
+        writeSprintPayload($sprintAggregator, $projectConfig, $writer, $projectOwner, $projectNumber);
         continue;
     }
 
