@@ -109,6 +109,7 @@ jobs:
       - name: Build selected data files
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_PROJECT_TOKEN: ${{ secrets.GITHUB_PROJECT_TOKEN }}
           BUILD_TARGETS: ${{ steps.build-targets.outputs.targets }}
         run: php backend/bin/build.php
 
