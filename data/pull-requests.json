@@ -5,7 +5,7 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-08T09:28:15+00:00",
+    "generatedAt": "2026-12-08T10:26:28+00:00",
     "count": 60,
     "repositories": [
         {
@@ -254,18 +254,18 @@
             "url": "https://github.com/helsingborg-stad/miniorange-saml-20-single-sign-on"
         },
         {
-            "owner": "helsingborg-stad",
-            "name": "modularity-recommend",
-            "fullName": "helsingborg-stad/modularity-recommend",
-            "description": "Modularity recommend. Display static or AI generated recommendation links. ",
-            "url": "https://github.com/helsingborg-stad/modularity-recommend"
-        },
-        {
             "owner": "Considbrs-Webdev",
             "name": "modularity-folder-browser",
             "fullName": "Considbrs-Webdev/modularity-folder-browser",
             "description": "",
             "url": "https://github.com/Considbrs-Webdev/modularity-folder-browser"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "modularity-recommend",
+            "fullName": "helsingborg-stad/modularity-recommend",
+            "description": "Modularity recommend. Display static or AI generated recommendation links. ",
+            "url": "https://github.com/helsingborg-stad/modularity-recommend"
         },
         {
             "owner": "Considbrs-Webdev",
@@ -927,6 +927,46 @@
     ],
     "items": [
         {
+            "id": "PR_kwDOCquRHc8AAAABVFk_4w",
+            "title": "feat(segment): compressed card for narrow lists",
+            "url": "https://github.com/helsingborg-stad/styleguide/pull/1409",
+            "repository": "helsingborg-stad/styleguide",
+            "createdAt": "2026-12-08T09:57:57Z",
+            "number": 1409,
+            "state": "OPEN",
+            "author": {
+                "login": "camitzdennis",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/153924153?u=56c8f99798fa05d5cd4d86e282b5e7a91f4f5626&v=4",
+                "url": "https://github.com/camitzdennis",
+                "company": "@helsingborg-stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 1
+            },
+            "relationships": [
+                {
+                    "event": "cross-referenced",
+                    "title": "feat: compact event rows on phones and a smaller single event title",
+                    "url": "https://github.com/helsingborg-stad/Municipio/pull/2506",
+                    "repository": "helsingborg-stad/Municipio"
+                }
+            ]
+        },
+        {
             "id": "PR_kwDOAuIygs8AAAABUz8eIw",
             "title": "feat: compact event rows on phones and a smaller single event title",
             "url": "https://github.com/helsingborg-stad/Municipio/pull/2506",
@@ -955,7 +995,7 @@
                 "totalBlockedBy": 0,
                 "blocking": 0,
                 "totalBlocking": 0,
-                "linked": 1
+                "linked": 2
             },
             "relationships": [
                 {
@@ -963,6 +1003,12 @@
                     "title": "feat: app mode with Settings \u2192 App (app bar, tabs, favorites) for sites shown in an app",
                     "url": "https://github.com/helsingborg-stad/Municipio/pull/2494",
                     "repository": "helsingborg-stad/Municipio"
+                },
+                {
+                    "event": "cross-referenced",
+                    "title": "feat(segment): compressed card for narrow lists",
+                    "url": "https://github.com/helsingborg-stad/styleguide/pull/1409",
+                    "repository": "helsingborg-stad/styleguide"
                 }
             ]
         },
@@ -1064,64 +1110,6 @@
                 "linked": 0
             },
             "relationships": []
-        },
-        {
-            "id": "PR_kwDOAuIygs8AAAABT58Vjg",
-            "title": "feat: app mode with Settings \u2192 App (app bar, tabs, favorites) for sites shown in an app",
-            "url": "https://github.com/helsingborg-stad/Municipio/pull/2494",
-            "repository": "helsingborg-stad/Municipio",
-            "createdAt": "2026-12-03T16:41:07Z",
-            "number": 2494,
-            "state": "OPEN",
-            "author": {
-                "login": "camitzdennis",
-                "avatarUrl": "https://avatars.githubusercontent.com/u/153924153?u=56c8f99798fa05d5cd4d86e282b5e7a91f4f5626&v=4",
-                "url": "https://github.com/camitzdennis",
-                "company": "@helsingborg-stad"
-            },
-            "assignees": [],
-            "labels": [],
-            "milestone": null,
-            "type": null,
-            "subIssues": {
-                "total": 0,
-                "completed": 0,
-                "percentCompleted": 0
-            },
-            "subIssueUrls": [],
-            "relationshipSummary": {
-                "blockedBy": 0,
-                "totalBlockedBy": 0,
-                "blocking": 0,
-                "totalBlocking": 0,
-                "linked": 4
-            },
-            "relationships": [
-                {
-                    "event": "cross-referenced",
-                    "title": "feat: add appheader and appfooter components",
-                    "url": "https://github.com/helsingborg-stad/styleguide/pull/1403",
-                    "repository": "helsingborg-stad/styleguide"
-                },
-                {
-                    "event": "cross-referenced",
-                    "title": "feat: add AppHeader and AppFooter components",
-                    "url": "https://github.com/helsingborg-stad/component-library/pull/792",
-                    "repository": "helsingborg-stad/component-library"
-                },
-                {
-                    "event": "cross-referenced",
-                    "title": "fix(appfooter): sticky instead of fixed, so the page needs no room for the tab bar",
-                    "url": "https://github.com/helsingborg-stad/styleguide/pull/1408",
-                    "repository": "helsingborg-stad/styleguide"
-                },
-                {
-                    "event": "cross-referenced",
-                    "title": "feat(appheader): titleHeadingLevel, so the title can be the page's heading",
-                    "url": "https://github.com/helsingborg-stad/component-library/pull/793",
-                    "repository": "helsingborg-stad/component-library"
-                }
-            ]
         },
         {
             "id": "PR_kwDOGti0H88AAAABT2ySVw",
