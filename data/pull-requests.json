@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-09T10:30:44+00:00",
-    "count": 60,
+    "generatedAt": "2026-12-09T11:29:35+00:00",
+    "count": 61,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -23,18 +23,18 @@
             "url": "https://github.com/helsingborg-stad/Blade"
         },
         {
-            "owner": "helsingborg-stad",
-            "name": "styleguide",
-            "fullName": "helsingborg-stad/styleguide",
-            "description": "Version 2.0 of the Helsingborg Stad styleguide",
-            "url": "https://github.com/helsingborg-stad/styleguide"
-        },
-        {
             "owner": "municipio-se",
             "name": "municipio-deployment",
             "fullName": "municipio-se/municipio-deployment",
             "description": "Deploy Municipio",
             "url": "https://github.com/municipio-se/municipio-deployment"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "styleguide",
+            "fullName": "helsingborg-stad/styleguide",
+            "description": "Version 2.0 of the Helsingborg Stad styleguide",
+            "url": "https://github.com/helsingborg-stad/styleguide"
         },
         {
             "owner": "helsingborg-stad",
@@ -932,6 +932,39 @@
         }
     ],
     "items": [
+        {
+            "id": "PR_kwDOAuIygs8AAAABVaWisQ",
+            "title": "feat: extend external content filtering functionality",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2512",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-12-09T11:00:13Z",
+            "number": 2512,
+            "state": "OPEN",
+            "author": {
+                "login": "thorbrink",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/1064724?u=c160d0bbd448da06436bb83b1b60b1f37efbb887&v=4",
+                "url": "https://github.com/thorbrink",
+                "company": "@helsingborg-stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
         {
             "id": "PR_kwDOLwUbvs8AAAABVZmDAw",
             "title": "Feat/internal education events",
