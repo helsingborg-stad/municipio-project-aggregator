@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-10T08:34:29+00:00",
-    "count": 56,
+    "generatedAt": "2026-12-10T09:31:56+00:00",
+    "count": 55,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -254,13 +254,6 @@
             "url": "https://github.com/helsingborg-stad/miniorange-saml-20-single-sign-on"
         },
         {
-            "owner": "Considbrs-Webdev",
-            "name": "modularity-link-cards",
-            "fullName": "Considbrs-Webdev/modularity-link-cards",
-            "description": "A grid of clickable link cards with icons.",
-            "url": "https://github.com/Considbrs-Webdev/modularity-link-cards"
-        },
-        {
             "owner": "helsingborg-stad",
             "name": "wpmu-correct-file-paths",
             "fullName": "helsingborg-stad/wpmu-correct-file-paths",
@@ -273,6 +266,13 @@
             "fullName": "helsingborg-stad/wpmu-acf-fatal-error-when-used-too-early",
             "description": "Throws a descriptive exception when an ACF field is accessed before WordPress has initialized.",
             "url": "https://github.com/helsingborg-stad/wpmu-acf-fatal-error-when-used-too-early"
+        },
+        {
+            "owner": "Considbrs-Webdev",
+            "name": "modularity-link-cards",
+            "fullName": "Considbrs-Webdev/modularity-link-cards",
+            "description": "A grid of clickable link cards with icons.",
+            "url": "https://github.com/Considbrs-Webdev/modularity-link-cards"
         },
         {
             "owner": "Considbrs-Webdev",
@@ -933,50 +933,17 @@
     ],
     "items": [
         {
-            "id": "PR_kwDOJJX2D88AAAABVrrUYg",
-            "title": "feat: support Illuminate 11, 12 and 13 so Carbon 3 can be used",
-            "url": "https://github.com/helsingborg-stad/Blade/pull/11",
-            "repository": "helsingborg-stad/Blade",
-            "createdAt": "2026-12-10T07:54:45Z",
-            "number": 11,
+            "id": "PR_kwDOE96d8c8AAAABVtBfLA",
+            "title": "fix: accept ComponentSlot in Scope and Inheritboundary",
+            "url": "https://github.com/helsingborg-stad/component-library/pull/796",
+            "repository": "helsingborg-stad/component-library",
+            "createdAt": "2026-12-10T09:30:52Z",
+            "number": 796,
             "state": "OPEN",
             "author": {
                 "login": "thorbrink",
                 "avatarUrl": "https://avatars.githubusercontent.com/u/1064724?u=c160d0bbd448da06436bb83b1b60b1f37efbb887&v=4",
                 "url": "https://github.com/thorbrink",
-                "company": "@helsingborg-stad"
-            },
-            "assignees": [],
-            "labels": [],
-            "milestone": null,
-            "type": null,
-            "subIssues": {
-                "total": 0,
-                "completed": 0,
-                "percentCompleted": 0
-            },
-            "subIssueUrls": [],
-            "relationshipSummary": {
-                "blockedBy": 0,
-                "totalBlockedBy": 0,
-                "blocking": 0,
-                "totalBlocking": 0,
-                "linked": 0
-            },
-            "relationships": []
-        },
-        {
-            "id": "PR_kwDOAuIygs8AAAABVrIBew",
-            "title": "fix(kulturkortet): create the Visma session on login click and cache only the anonymous view",
-            "url": "https://github.com/helsingborg-stad/Municipio/pull/2514",
-            "repository": "helsingborg-stad/Municipio",
-            "createdAt": "2026-12-10T07:12:20Z",
-            "number": 2514,
-            "state": "OPEN",
-            "author": {
-                "login": "camitzdennis",
-                "avatarUrl": "https://avatars.githubusercontent.com/u/153924153?u=56c8f99798fa05d5cd4d86e282b5e7a91f4f5626&v=4",
-                "url": "https://github.com/camitzdennis",
                 "company": "@helsingborg-stad"
             },
             "assignees": [],
