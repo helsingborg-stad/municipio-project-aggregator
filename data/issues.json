@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-10T07:17:59+00:00",
-    "count": 52,
+    "generatedAt": "2026-12-10T08:20:38+00:00",
+    "count": 53,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -938,6 +938,39 @@
         }
     ],
     "items": [
+        {
+            "id": "I_kwDOCquRHc8AAAABnC5PPw",
+            "title": "Add a 20px option for base font size",
+            "url": "https://github.com/helsingborg-stad/styleguide/issues/1412",
+            "repository": "helsingborg-stad/styleguide",
+            "createdAt": "2026-12-10T08:01:58Z",
+            "number": 1412,
+            "state": "OPEN",
+            "author": {
+                "login": "WilliamLundqvist",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/157830304?u=1518f2787ea42dee9e4e4579a9b7a38ab91887f6&v=4",
+                "url": "https://github.com/WilliamLundqvist",
+                "company": "Consid Bor\u00e5s AB"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
         {
             "id": "I_kwDOAuIygs8AAAABmskWqw",
             "title": "Flexible header margin setting cannot remove the space between items",
