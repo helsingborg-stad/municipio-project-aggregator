@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-10T07:31:20+00:00",
-    "count": 55,
+    "generatedAt": "2026-12-10T08:34:29+00:00",
+    "count": 56,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -157,13 +157,6 @@
         },
         {
             "owner": "helsingborg-stad",
-            "name": "modularity-entryscape",
-            "fullName": "helsingborg-stad/modularity-entryscape",
-            "description": "Enables modules to display entryscape ",
-            "url": "https://github.com/helsingborg-stad/modularity-entryscape"
-        },
-        {
-            "owner": "helsingborg-stad",
             "name": "webhooks-manager",
             "fullName": "helsingborg-stad/webhooks-manager",
             "description": "Create and manage webhooks from WordPress action hooks",
@@ -175,6 +168,13 @@
             "fullName": "helsingborg-stad/modularity-testimonials",
             "description": "Modularity plugin to display testemonials",
             "url": "https://github.com/helsingborg-stad/modularity-testimonials"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "modularity-entryscape",
+            "fullName": "helsingborg-stad/modularity-entryscape",
+            "description": "Enables modules to display entryscape ",
+            "url": "https://github.com/helsingborg-stad/modularity-entryscape"
         },
         {
             "owner": "helsingborg-stad",
@@ -933,8 +933,41 @@
     ],
     "items": [
         {
+            "id": "PR_kwDOJJX2D88AAAABVrrUYg",
+            "title": "feat: support Illuminate 11, 12 and 13 so Carbon 3 can be used",
+            "url": "https://github.com/helsingborg-stad/Blade/pull/11",
+            "repository": "helsingborg-stad/Blade",
+            "createdAt": "2026-12-10T07:54:45Z",
+            "number": 11,
+            "state": "OPEN",
+            "author": {
+                "login": "thorbrink",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/1064724?u=c160d0bbd448da06436bb83b1b60b1f37efbb887&v=4",
+                "url": "https://github.com/thorbrink",
+                "company": "@helsingborg-stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
             "id": "PR_kwDOAuIygs8AAAABVrIBew",
-            "title": "fix(kulturkortet): stop page cache from serving a stale login link",
+            "title": "fix(kulturkortet): create the Visma session on login click and cache only the anonymous view",
             "url": "https://github.com/helsingborg-stad/Municipio/pull/2514",
             "repository": "helsingborg-stad/Municipio",
             "createdAt": "2026-12-10T07:12:20Z",
