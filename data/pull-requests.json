@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-11T11:29:14+00:00",
-    "count": 58,
+    "generatedAt": "2026-12-11T12:36:16+00:00",
+    "count": 61,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -157,6 +157,13 @@
         },
         {
             "owner": "helsingborg-stad",
+            "name": "modularity-entryscape",
+            "fullName": "helsingborg-stad/modularity-entryscape",
+            "description": "Enables modules to display entryscape ",
+            "url": "https://github.com/helsingborg-stad/modularity-entryscape"
+        },
+        {
+            "owner": "helsingborg-stad",
             "name": "webhooks-manager",
             "fullName": "helsingborg-stad/webhooks-manager",
             "description": "Create and manage webhooks from WordPress action hooks",
@@ -168,13 +175,6 @@
             "fullName": "helsingborg-stad/modularity-testimonials",
             "description": "Modularity plugin to display testemonials",
             "url": "https://github.com/helsingborg-stad/modularity-testimonials"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "modularity-entryscape",
-            "fullName": "helsingborg-stad/modularity-entryscape",
-            "description": "Enables modules to display entryscape ",
-            "url": "https://github.com/helsingborg-stad/modularity-entryscape"
         },
         {
             "owner": "helsingborg-stad",
@@ -933,6 +933,131 @@
     ],
     "items": [
         {
+            "id": "PR_kwDOAuIygs8AAAABWC_TVQ",
+            "title": "feat: scroll menu listing sideways on mobile",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2524",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-12-11T12:01:57Z",
+            "number": 2524,
+            "state": "OPEN",
+            "author": {
+                "login": "camitzdennis",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/153924153?u=56c8f99798fa05d5cd4d86e282b5e7a91f4f5626&v=4",
+                "url": "https://github.com/camitzdennis",
+                "company": "@helsingborg-stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "PR_kwDOE96d8c8AAAABWC9_UA",
+            "title": "feat: add narrowOnly parameter to slider",
+            "url": "https://github.com/helsingborg-stad/component-library/pull/800",
+            "repository": "helsingborg-stad/component-library",
+            "createdAt": "2026-12-11T12:00:32Z",
+            "number": 800,
+            "state": "OPEN",
+            "author": {
+                "login": "camitzdennis",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/153924153?u=56c8f99798fa05d5cd4d86e282b5e7a91f4f5626&v=4",
+                "url": "https://github.com/camitzdennis",
+                "company": "@helsingborg-stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 2
+            },
+            "relationships": [
+                {
+                    "event": "cross-referenced",
+                    "title": "feat: scroll menu listing sideways on mobile",
+                    "url": "https://github.com/helsingborg-stad/Municipio/pull/2524",
+                    "repository": "helsingborg-stad/Municipio"
+                },
+                {
+                    "event": "cross-referenced",
+                    "title": "feat: add narrow only mode to slider",
+                    "url": "https://github.com/helsingborg-stad/styleguide/pull/1415",
+                    "repository": "helsingborg-stad/styleguide"
+                }
+            ]
+        },
+        {
+            "id": "PR_kwDOCquRHc8AAAABWC9eWg",
+            "title": "feat: add narrow only mode to slider",
+            "url": "https://github.com/helsingborg-stad/styleguide/pull/1415",
+            "repository": "helsingborg-stad/styleguide",
+            "createdAt": "2026-12-11T11:59:57Z",
+            "number": 1415,
+            "state": "OPEN",
+            "author": {
+                "login": "camitzdennis",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/153924153?u=56c8f99798fa05d5cd4d86e282b5e7a91f4f5626&v=4",
+                "url": "https://github.com/camitzdennis",
+                "company": "@helsingborg-stad"
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 2
+            },
+            "relationships": [
+                {
+                    "event": "cross-referenced",
+                    "title": "feat: add narrowOnly parameter to slider",
+                    "url": "https://github.com/helsingborg-stad/component-library/pull/800",
+                    "repository": "helsingborg-stad/component-library"
+                },
+                {
+                    "event": "cross-referenced",
+                    "title": "feat: scroll menu listing sideways on mobile",
+                    "url": "https://github.com/helsingborg-stad/Municipio/pull/2524",
+                    "repository": "helsingborg-stad/Municipio"
+                }
+            ]
+        },
+        {
             "id": "PR_kwDOAuIygs8AAAABWBKXRw",
             "title": "feat: selectable number of visible menu listing children",
             "url": "https://github.com/helsingborg-stad/Municipio/pull/2522",
@@ -961,9 +1086,16 @@
                 "totalBlockedBy": 0,
                 "blocking": 0,
                 "totalBlocking": 0,
-                "linked": 0
+                "linked": 1
             },
-            "relationships": []
+            "relationships": [
+                {
+                    "event": "cross-referenced",
+                    "title": "feat: scroll menu listing sideways on mobile",
+                    "url": "https://github.com/helsingborg-stad/Municipio/pull/2524",
+                    "repository": "helsingborg-stad/Municipio"
+                }
+            ]
         },
         {
             "id": "PR_kwDOAuIygs8AAAABWAC17g",
