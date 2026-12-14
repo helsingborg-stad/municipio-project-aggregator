@@ -49,7 +49,7 @@ describe('getMilestoneGroups', () => {
 describe('formatRelativeTime', () => {
   it('formats past dates using the browser locale', () => {
     const format = vi.fn().mockReturnValue('2 days ago');
-    const relativeTimeFormat = vi.spyOn(Intl, 'RelativeTimeFormat').mockImplementation((locale, options) => {
+    const relativeTimeFormat = vi.spyOn(Intl, 'RelativeTimeFormat').mockImplementation(function (locale, options) {
       expect(locale).toBeUndefined();
       expect(options).toEqual({ numeric: 'auto' });
 
@@ -67,7 +67,7 @@ describe('formatRelativeTime', () => {
 describe('formatTimestamp', () => {
   it('formats timestamps using the browser locale and local timezone', () => {
     const format = vi.fn().mockReturnValue('Apr 22, 2026, 12:00');
-    const dateTimeFormat = vi.spyOn(Intl, 'DateTimeFormat').mockImplementation((locale, options) => {
+    const dateTimeFormat = vi.spyOn(Intl, 'DateTimeFormat').mockImplementation(function (locale, options) {
       expect(locale).toBeUndefined();
       expect(options).toEqual({
         year: 'numeric',
