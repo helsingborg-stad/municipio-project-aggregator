@@ -5,7 +5,7 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-14T22:13:40+00:00",
+    "generatedAt": "2026-12-14T23:13:41+00:00",
     "count": 55,
     "repositories": [
         {
@@ -17,17 +17,17 @@
         },
         {
             "owner": "helsingborg-stad",
-            "name": "Blade",
-            "fullName": "helsingborg-stad/Blade",
-            "description": "Use Laravel Blade in any PHP project.",
-            "url": "https://github.com/helsingborg-stad/Blade"
-        },
-        {
-            "owner": "helsingborg-stad",
             "name": "styleguide",
             "fullName": "helsingborg-stad/styleguide",
             "description": "Version 2.0 of the Helsingborg Stad styleguide",
             "url": "https://github.com/helsingborg-stad/styleguide"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "Blade",
+            "fullName": "helsingborg-stad/Blade",
+            "description": "Use Laravel Blade in any PHP project.",
+            "url": "https://github.com/helsingborg-stad/Blade"
         },
         {
             "owner": "municipio-se",
@@ -310,6 +310,27 @@
             "url": "https://github.com/helsingborg-stad/municipio-e2e-tests"
         },
         {
+            "owner": "helsingborg-stad",
+            "name": "project-synchronizer",
+            "fullName": "helsingborg-stad/project-synchronizer",
+            "description": "",
+            "url": "https://github.com/helsingborg-stad/project-synchronizer"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "broken-link-detector",
+            "fullName": "helsingborg-stad/broken-link-detector",
+            "description": "Detects and fixes broken links (internally)",
+            "url": "https://github.com/helsingborg-stad/broken-link-detector"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "visit-custom-posttypes-taxonomies",
+            "fullName": "helsingborg-stad/visit-custom-posttypes-taxonomies",
+            "description": "",
+            "url": "https://github.com/helsingborg-stad/visit-custom-posttypes-taxonomies"
+        },
+        {
             "owner": "Considbrs-Webdev",
             "name": "modularity-a-o",
             "fullName": "Considbrs-Webdev/modularity-a-o",
@@ -350,27 +371,6 @@
             "fullName": "helsingborg-stad/api-volunteer-manager-integration",
             "description": "",
             "url": "https://github.com/helsingborg-stad/api-volunteer-manager-integration"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "project-synchronizer",
-            "fullName": "helsingborg-stad/project-synchronizer",
-            "description": "",
-            "url": "https://github.com/helsingborg-stad/project-synchronizer"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "visit-custom-posttypes-taxonomies",
-            "fullName": "helsingborg-stad/visit-custom-posttypes-taxonomies",
-            "description": "",
-            "url": "https://github.com/helsingborg-stad/visit-custom-posttypes-taxonomies"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "broken-link-detector",
-            "fullName": "helsingborg-stad/broken-link-detector",
-            "description": "Detects and fixes broken links (internally)",
-            "url": "https://github.com/helsingborg-stad/broken-link-detector"
         },
         {
             "owner": "helsingborg-stad",
