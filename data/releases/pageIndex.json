@@ -1,8 +1,8 @@
 {
     "source": "releases",
     "sourceScope": "GitHub",
-    "generatedAt": "2026-12-17T08:46:29+00:00",
-    "count": 105,
+    "generatedAt": "2026-12-17T09:46:18+00:00",
+    "count": 106,
     "pageSize": 10,
     "pageCount": 11,
     "repository": {
@@ -66,7 +66,7 @@
         {
             "pageNumber": 11,
             "file": "page-11.json",
-            "itemCount": 5
+            "itemCount": 6
         }
     ]
 }
