@@ -5,7 +5,7 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-18T13:26:06+00:00",
+    "generatedAt": "2026-12-18T14:25:49+00:00",
     "count": 24,
     "repositories": [
         {
@@ -199,17 +199,17 @@
         },
         {
             "owner": "helsingborg-stad",
-            "name": "media-usage",
-            "fullName": "helsingborg-stad/media-usage",
-            "description": "Track the use of attachments across posts, meta and options",
-            "url": "https://github.com/helsingborg-stad/media-usage"
-        },
-        {
-            "owner": "helsingborg-stad",
             "name": "api-alarm-integration",
             "fullName": "helsingborg-stad/api-alarm-integration",
             "description": "Alarmtj\u00e4nst f\u00f6r helsingborg stad. ",
             "url": "https://github.com/helsingborg-stad/api-alarm-integration"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "media-usage",
+            "fullName": "helsingborg-stad/media-usage",
+            "description": "Track the use of attachments across posts, meta and options",
+            "url": "https://github.com/helsingborg-stad/media-usage"
         },
         {
             "owner": "helsingborg-stad",
@@ -324,20 +324,6 @@
             "url": "https://github.com/helsingborg-stad/municipio-e2e-tests"
         },
         {
-            "owner": "Considbrs-Webdev",
-            "name": "modularity-a-o",
-            "fullName": "Considbrs-Webdev/modularity-a-o",
-            "description": "",
-            "url": "https://github.com/Considbrs-Webdev/modularity-a-o"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "OpenStreetMap",
-            "fullName": "helsingborg-stad/OpenStreetMap",
-            "description": "",
-            "url": "https://github.com/helsingborg-stad/OpenStreetMap"
-        },
-        {
             "owner": "helsingborg-stad",
             "name": "multi-network-urls",
             "fullName": "helsingborg-stad/multi-network-urls",
@@ -350,6 +336,20 @@
             "fullName": "helsingborg-stad/api-volunteer-manager-integration",
             "description": "",
             "url": "https://github.com/helsingborg-stad/api-volunteer-manager-integration"
+        },
+        {
+            "owner": "Considbrs-Webdev",
+            "name": "modularity-a-o",
+            "fullName": "Considbrs-Webdev/modularity-a-o",
+            "description": "",
+            "url": "https://github.com/Considbrs-Webdev/modularity-a-o"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "OpenStreetMap",
+            "fullName": "helsingborg-stad/OpenStreetMap",
+            "description": "",
+            "url": "https://github.com/helsingborg-stad/OpenStreetMap"
         },
         {
             "owner": "helsingborg-stad",
@@ -430,13 +430,6 @@
         },
         {
             "owner": "helsingborg-stad",
-            "name": "wpmu-fatal-error-when-equeue-too-early",
-            "fullName": "helsingborg-stad/wpmu-fatal-error-when-equeue-too-early",
-            "description": "Throws a descriptive exception when an enqueue or register of a asset is made before WordPress has initialized.",
-            "url": "https://github.com/helsingborg-stad/wpmu-fatal-error-when-equeue-too-early"
-        },
-        {
-            "owner": "helsingborg-stad",
             "name": "municipio-vite",
             "fullName": "helsingborg-stad/municipio-vite",
             "description": "Vite packages for municipio projects",
@@ -476,6 +469,13 @@
             "fullName": "helsingborg-stad/api-sponsor-manager",
             "description": "",
             "url": "https://github.com/helsingborg-stad/api-sponsor-manager"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "wpmu-fatal-error-when-equeue-too-early",
+            "fullName": "helsingborg-stad/wpmu-fatal-error-when-equeue-too-early",
+            "description": "Throws a descriptive exception when an enqueue or register of a asset is made before WordPress has initialized.",
+            "url": "https://github.com/helsingborg-stad/wpmu-fatal-error-when-equeue-too-early"
         },
         {
             "owner": "helsingborg-stad",
@@ -898,7 +898,7 @@
             "login": "thorbrink",
             "avatarUrl": "https://avatars.githubusercontent.com/u/1064724?v=4",
             "url": "https://github.com/thorbrink",
-            "company": "@helsingborg-stad"
+            "company": ""
         },
         {
             "login": "tommymo",
@@ -927,17 +927,17 @@
     ],
     "items": [
         {
-            "id": "PR_kwDOGyB3t88AAAABYBovGQ",
-            "title": "6.7.1",
-            "url": "https://github.com/municipio-se/municipio-deployment/pull/256",
-            "repository": "municipio-se/municipio-deployment",
-            "createdAt": "2026-12-18T12:46:53Z",
-            "number": 256,
+            "id": "PR_kwDOAuIygs8AAAABYC_lKw",
+            "title": "feat: show education events like events in schema archives",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2545",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-12-18T14:16:50Z",
+            "number": 2545,
             "state": "OPEN",
             "author": {
-                "login": "thorbrink",
-                "avatarUrl": "https://avatars.githubusercontent.com/u/1064724?u=c160d0bbd448da06436bb83b1b60b1f37efbb887&v=4",
-                "url": "https://github.com/thorbrink",
+                "login": "camitzdennis",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/153924153?u=56c8f99798fa05d5cd4d86e282b5e7a91f4f5626&v=4",
+                "url": "https://github.com/camitzdennis",
                 "company": "@helsingborg-stad"
             },
             "assignees": [],
