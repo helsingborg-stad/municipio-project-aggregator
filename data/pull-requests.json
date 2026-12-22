@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-22T08:28:32+00:00",
-    "count": 26,
+    "generatedAt": "2026-12-22T09:27:29+00:00",
+    "count": 27,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -241,17 +241,17 @@
         },
         {
             "owner": "Considbrs-Webdev",
-            "name": "modularity-folder-browser",
-            "fullName": "Considbrs-Webdev/modularity-folder-browser",
-            "description": "",
-            "url": "https://github.com/Considbrs-Webdev/modularity-folder-browser"
-        },
-        {
-            "owner": "Considbrs-Webdev",
             "name": "modularity-link-cards",
             "fullName": "Considbrs-Webdev/modularity-link-cards",
             "description": "A grid of clickable link cards with icons.",
             "url": "https://github.com/Considbrs-Webdev/modularity-link-cards"
+        },
+        {
+            "owner": "Considbrs-Webdev",
+            "name": "modularity-folder-browser",
+            "fullName": "Considbrs-Webdev/modularity-folder-browser",
+            "description": "",
+            "url": "https://github.com/Considbrs-Webdev/modularity-folder-browser"
         },
         {
             "owner": "helsingborg-stad",
@@ -927,8 +927,48 @@
     ],
     "items": [
         {
+            "id": "PR_kwDOAuIygs8AAAABY-zOng",
+            "title": "feat!: integrate Component Library and Styleguide into Municipio",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2547",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-12-22T08:42:27Z",
+            "number": 2547,
+            "state": "OPEN",
+            "author": {
+                "login": "nRamstedt",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/16800993?u=5f32ebc2004233b9102ef6566138977e3411c7f3&v=4",
+                "url": "https://github.com/nRamstedt",
+                "company": ""
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 1
+            },
+            "relationships": [
+                {
+                    "event": "cross-referenced",
+                    "title": "7.0.0",
+                    "url": "https://github.com/municipio-se/municipio-deployment/pull/258",
+                    "repository": "municipio-se/municipio-deployment"
+                }
+            ]
+        },
+        {
             "id": "PR_kwDOGyB3t88AAAABY-e72Q",
-            "title": "Stage",
+            "title": "7.0.0",
             "url": "https://github.com/municipio-se/municipio-deployment/pull/258",
             "repository": "municipio-se/municipio-deployment",
             "createdAt": "2026-12-22T08:24:40Z",
