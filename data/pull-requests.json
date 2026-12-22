@@ -5,7 +5,7 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-21T23:25:35+00:00",
+    "generatedAt": "2026-12-22T00:39:51+00:00",
     "count": 25,
     "repositories": [
         {
@@ -17,17 +17,17 @@
         },
         {
             "owner": "helsingborg-stad",
-            "name": "Blade",
-            "fullName": "helsingborg-stad/Blade",
-            "description": "Use Laravel Blade in any PHP project.",
-            "url": "https://github.com/helsingborg-stad/Blade"
-        },
-        {
-            "owner": "helsingborg-stad",
             "name": "styleguide",
             "fullName": "helsingborg-stad/styleguide",
             "description": "Version 2.0 of the Helsingborg Stad styleguide",
             "url": "https://github.com/helsingborg-stad/styleguide"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "Blade",
+            "fullName": "helsingborg-stad/Blade",
+            "description": "Use Laravel Blade in any PHP project.",
+            "url": "https://github.com/helsingborg-stad/Blade"
         },
         {
             "owner": "municipio-se",
@@ -283,6 +283,20 @@
         },
         {
             "owner": "helsingborg-stad",
+            "name": "search-statistics",
+            "fullName": "helsingborg-stad/search-statistics",
+            "description": "Adds awesome but simple search statistics to WordPress Admin. ",
+            "url": "https://github.com/helsingborg-stad/search-statistics"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "acf-openstreetmap-field",
+            "fullName": "helsingborg-stad/acf-openstreetmap-field",
+            "description": "",
+            "url": "https://github.com/helsingborg-stad/acf-openstreetmap-field"
+        },
+        {
+            "owner": "helsingborg-stad",
             "name": "modularity-recommend",
             "fullName": "helsingborg-stad/modularity-recommend",
             "description": "Modularity recommend. Display static or AI generated recommendation links. ",
@@ -308,20 +322,6 @@
             "fullName": "helsingborg-stad/municipio-e2e-tests",
             "description": "",
             "url": "https://github.com/helsingborg-stad/municipio-e2e-tests"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "acf-openstreetmap-field",
-            "fullName": "helsingborg-stad/acf-openstreetmap-field",
-            "description": "",
-            "url": "https://github.com/helsingborg-stad/acf-openstreetmap-field"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "search-statistics",
-            "fullName": "helsingborg-stad/search-statistics",
-            "description": "Adds awesome but simple search statistics to WordPress Admin. ",
-            "url": "https://github.com/helsingborg-stad/search-statistics"
         },
         {
             "owner": "Considbrs-Webdev",
