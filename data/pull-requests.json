@@ -5,8 +5,8 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-23T07:27:32+00:00",
-    "count": 27,
+    "generatedAt": "2026-12-23T08:28:13+00:00",
+    "count": 29,
     "repositories": [
         {
             "owner": "helsingborg-stad",
@@ -268,20 +268,6 @@
             "url": "https://github.com/helsingborg-stad/miniorange-saml-20-single-sign-on"
         },
         {
-            "owner": "helsingborg-stad",
-            "name": "wpmu-correct-file-paths",
-            "fullName": "helsingborg-stad/wpmu-correct-file-paths",
-            "description": "esolves incorrect file paths, when migrating databases between different environments.",
-            "url": "https://github.com/helsingborg-stad/wpmu-correct-file-paths"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "wpmu-acf-fatal-error-when-used-too-early",
-            "fullName": "helsingborg-stad/wpmu-acf-fatal-error-when-used-too-early",
-            "description": "Throws a descriptive exception when an ACF field is accessed before WordPress has initialized.",
-            "url": "https://github.com/helsingborg-stad/wpmu-acf-fatal-error-when-used-too-early"
-        },
-        {
             "owner": "Considbrs-Webdev",
             "name": "modularity-opening-hours",
             "fullName": "Considbrs-Webdev/modularity-opening-hours",
@@ -294,6 +280,20 @@
             "fullName": "helsingborg-stad/modularity-dynamic-guides",
             "description": "Module for displaying interactive guides",
             "url": "https://github.com/helsingborg-stad/modularity-dynamic-guides"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "wpmu-correct-file-paths",
+            "fullName": "helsingborg-stad/wpmu-correct-file-paths",
+            "description": "esolves incorrect file paths, when migrating databases between different environments.",
+            "url": "https://github.com/helsingborg-stad/wpmu-correct-file-paths"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "wpmu-acf-fatal-error-when-used-too-early",
+            "fullName": "helsingborg-stad/wpmu-acf-fatal-error-when-used-too-early",
+            "description": "Throws a descriptive exception when an ACF field is accessed before WordPress has initialized.",
+            "url": "https://github.com/helsingborg-stad/wpmu-acf-fatal-error-when-used-too-early"
         },
         {
             "owner": "helsingborg-stad",
@@ -360,6 +360,20 @@
         },
         {
             "owner": "helsingborg-stad",
+            "name": "multi-network-urls",
+            "fullName": "helsingborg-stad/multi-network-urls",
+            "description": "",
+            "url": "https://github.com/helsingborg-stad/multi-network-urls"
+        },
+        {
+            "owner": "helsingborg-stad",
+            "name": "api-volunteer-manager-integration",
+            "fullName": "helsingborg-stad/api-volunteer-manager-integration",
+            "description": "",
+            "url": "https://github.com/helsingborg-stad/api-volunteer-manager-integration"
+        },
+        {
+            "owner": "helsingborg-stad",
             "name": "wpmu-focus-point",
             "fullName": "helsingborg-stad/wpmu-focus-point",
             "description": "",
@@ -378,20 +392,6 @@
             "fullName": "helsingborg-stad/acf-icon-field",
             "description": "",
             "url": "https://github.com/helsingborg-stad/acf-icon-field"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "multi-network-urls",
-            "fullName": "helsingborg-stad/multi-network-urls",
-            "description": "",
-            "url": "https://github.com/helsingborg-stad/multi-network-urls"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "api-volunteer-manager-integration",
-            "fullName": "helsingborg-stad/api-volunteer-manager-integration",
-            "description": "",
-            "url": "https://github.com/helsingborg-stad/api-volunteer-manager-integration"
         },
         {
             "owner": "helsingborg-stad",
@@ -927,6 +927,72 @@
     ],
     "items": [
         {
+            "id": "PR_kwDOAuIygs8AAAABZXlZdg",
+            "title": "ci: build and verify standalone Styleguide documentation from Municipio",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2549",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-12-23T08:27:46Z",
+            "number": 2549,
+            "state": "OPEN",
+            "author": {
+                "login": "nRamstedt",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/16800993?u=5f32ebc2004233b9102ef6566138977e3411c7f3&v=4",
+                "url": "https://github.com/nRamstedt",
+                "company": ""
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
+            "id": "PR_kwDOAuIygs8AAAABZXk7VA",
+            "title": "ci: migrate Component Library and Styleguide test suites into Municipio",
+            "url": "https://github.com/helsingborg-stad/Municipio/pull/2548",
+            "repository": "helsingborg-stad/Municipio",
+            "createdAt": "2026-12-23T08:27:22Z",
+            "number": 2548,
+            "state": "OPEN",
+            "author": {
+                "login": "nRamstedt",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/16800993?u=5f32ebc2004233b9102ef6566138977e3411c7f3&v=4",
+                "url": "https://github.com/nRamstedt",
+                "company": ""
+            },
+            "assignees": [],
+            "labels": [],
+            "milestone": null,
+            "type": null,
+            "subIssues": {
+                "total": 0,
+                "completed": 0,
+                "percentCompleted": 0
+            },
+            "subIssueUrls": [],
+            "relationshipSummary": {
+                "blockedBy": 0,
+                "totalBlockedBy": 0,
+                "blocking": 0,
+                "totalBlocking": 0,
+                "linked": 0
+            },
+            "relationships": []
+        },
+        {
             "id": "PR_kwDOAuIygs8AAAABY-zOng",
             "title": "feat!: integrate Component Library and Styleguide into Municipio",
             "url": "https://github.com/helsingborg-stad/Municipio/pull/2547",
@@ -955,7 +1021,7 @@
                 "totalBlockedBy": 0,
                 "blocking": 0,
                 "totalBlocking": 0,
-                "linked": 2
+                "linked": 4
             },
             "relationships": [
                 {
@@ -969,6 +1035,18 @@
                     "title": "fix: authenticate npm during Docker builds",
                     "url": "https://github.com/municipio-se/municipio-deployment/pull/259",
                     "repository": "municipio-se/municipio-deployment"
+                },
+                {
+                    "event": "cross-referenced",
+                    "title": "ci: migrate Component Library and Styleguide test suites into Municipio",
+                    "url": "https://github.com/helsingborg-stad/Municipio/pull/2548",
+                    "repository": "helsingborg-stad/Municipio"
+                },
+                {
+                    "event": "cross-referenced",
+                    "title": "ci: build and verify standalone Styleguide documentation from Municipio",
+                    "url": "https://github.com/helsingborg-stad/Municipio/pull/2549",
+                    "repository": "helsingborg-stad/Municipio"
                 }
             ]
         },
