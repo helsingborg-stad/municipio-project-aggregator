@@ -5,7 +5,7 @@
         "municipio-se",
         "getmunicipio"
     ],
-    "generatedAt": "2026-12-29T12:30:41+00:00",
+    "generatedAt": "2026-12-29T13:25:32+00:00",
     "count": 34,
     "repositories": [
         {
@@ -331,6 +331,13 @@
             "url": "https://github.com/helsingborg-stad/api-volunteer-manager-integration"
         },
         {
+            "owner": "helsingborg-stad",
+            "name": "municipio-e2e-tests",
+            "fullName": "helsingborg-stad/municipio-e2e-tests",
+            "description": "",
+            "url": "https://github.com/helsingborg-stad/municipio-e2e-tests"
+        },
+        {
             "owner": "Considbrs-Webdev",
             "name": "modularity-a-o",
             "fullName": "Considbrs-Webdev/modularity-a-o",
@@ -343,13 +350,6 @@
             "fullName": "helsingborg-stad/OpenStreetMap",
             "description": "",
             "url": "https://github.com/helsingborg-stad/OpenStreetMap"
-        },
-        {
-            "owner": "helsingborg-stad",
-            "name": "municipio-e2e-tests",
-            "fullName": "helsingborg-stad/municipio-e2e-tests",
-            "description": "",
-            "url": "https://github.com/helsingborg-stad/municipio-e2e-tests"
         },
         {
             "owner": "helsingborg-stad",
